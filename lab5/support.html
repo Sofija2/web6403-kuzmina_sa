@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поддержка — Scent of Character</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>Scent of Character</h1>
+        <p class="tagline">Подборка парфюма, вдохновлённая любимыми героями</p>
+        <nav class="main-nav">
+            <a href="index.html">Главная</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="support.html" class="active">Поддержка</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="page-title">Поддержка и контакты</h2>
+        <p class="page-subtitle">
+            Поделитесь своим мнением об аромате или задайте вопрос.
+            Мы открыты к идеям!
+        </p>
+
+        <section class="contact-form-section">
+            <h3>Оставить отзыв</h3>
+            
+            <form id="support-form" class="contact-form" novalidate>
+                
+                <label for="name">Ваше имя</label>
+                <input type="text" id="name" name="name" placeholder="Как к вам обращаться?">
+                <span class="hint" id="name-hint"></span>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="example@example.com">
+                <span class="hint" id="email-hint"></span>
+
+                <label for="character">На какой аромат оставляете отзыв?</label>
+                <input type="text" id="character" name="character" placeholder="Например, Леон Кеннеди">
+                <span class="hint" id="character-hint"></span>
+
+                <label for="message">Ваш отзыв</label>
+                <textarea id="message" name="message" rows="5" placeholder="Поделитесь впечатлениями"></textarea>
+                <span class="hint" id="message-hint"></span>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="consent" name="consent">
+                    <label for="consent">Согласие на обработку данных</label>
+                </div>
+                <span class="hint" id="consent-hint"></span>
+
+                <button type="submit" class="btn">Отправить отзыв</button>
+                <p id="form-status" class="form-status"></p>
+                
+            </form>
+        </section>
+
+        <section class="contacts">
+            <h3>Другие способы связи</h3>
+            <ul class="contact-list">
+                <li><span class="label">Email:</span> <a href="mailto:sofijasamara@gmail.com">sofijasamara@gmail.com</a></li>
+                <li><span class="label">Telegram:</span> @pupupow127</li>
+                <li><span class="label">Город:</span> Samara</li>
+            </ul>
+        </section>
+
+        <section class="faq">
+            <h3>Частые вопросы</h3>
+            <dl class="faq-list">
+                <dt>Можно ли использовать ваши подборки для покупки?</dt>
+                <dd>Да, это рекомендации. Но вкусы субъективны — лучше тестировать на коже.</dd>
+
+                <dt>Вы продаёте парфюм?</dt>
+                <dd>Нет, это учебный проект. Мы только вдохновляем.</dd>
+
+                <dt>Куда попадают мои отзывы?</dt>
+                <dd>После отправки они появляются в «Живой ленте отзывов» на странице каталога.</dd>
+            </dl>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <p>© 2026 Scent of Character. Учебный проект.</p>
+        <p>Связь: <a href="mailto:sofijasamara@gmail.com">sofijasamara@gmail.com</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
