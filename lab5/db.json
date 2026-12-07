@@ -1,0 +1,29 @@
+{
+  "reviews": [
+    {
+      "id": "1",
+      "character": "Леон Кеннеди",
+      "review": "Аромат опасности и спасения. Идеален!",
+      "date": "2026-05-01"
+    },
+    {
+      "id": "2",
+      "character": "Геральт",
+      "review": "Пахнет приключениями и травяными настоями.",
+      "date": "2026-05-02"
+    },
+    {
+      "id": "3",
+      "character": "Джеймс Сандерленд",
+      "review": "Туман, сырость и питерская тоска. Обожаю.",
+      "date": "2026-05-10"
+    },
+    {
+      "character": "frer",
+      "review": "farfdsdsfrfw",
+      "date": "2026-12-07",
+      "id": "1fSFOhroQUE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
